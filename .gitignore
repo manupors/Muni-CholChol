@@ -1,0 +1,11 @@
+node_modules
+.output
+.vercel
+.vinxi
+.cache
+dist
+*.log
+.DS_Store
+.env
+.env.local
+tsconfig.tsbuildinfo
